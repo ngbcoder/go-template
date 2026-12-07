@@ -18,7 +18,7 @@ day one; CI that checks formatting, vetting, testing, and building.
 |Dependencies|standard library only|no supply chain or `go.sum` for a starter|
 |Go version|1.27.4 (latest stable at creation)|match current toolchain; update on each template refresh|
 |Tests|table-driven unit tests in `internal/app/`|cheap to extend, no test framework needed|
-|Placeholders|`{{TOKEN}}` substituted by `init.py`|works with GitHub's "Use this template" flow|
+|Placeholders|double-brace `TOKEN` values substituted by `init.py`|works with GitHub's "Use this template" flow|
 
 ## Non-goals
 

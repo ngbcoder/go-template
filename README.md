@@ -19,11 +19,13 @@ dependencies. `main.go` delegates to `cmd/`, which delegates to `internal/app/`.
 
 ### Tokens
 
+Tokens are written as a double-braced name (for example, the first name below).
+
 | Token | Meaning | Default |
 |-|-|-|
-| `{{PROJECT_NAME}}` | lowercase project slug | `NAME` argument |
-| `{{MODULE_PATH}}` | Go module path | `github.com/ngbcoder/{{PROJECT_NAME}}` |
-| `{{APP_NAME}}` | display name | title-cased slug |
+| `PROJECT_NAME` | lowercase project slug | `NAME` argument |
+| `MODULE_PATH` | Go module path | `github.com/ngbcoder/{{PROJECT_NAME}}` |
+| `APP_NAME` | display name | title-cased slug |
 | `{{COPYRIGHT_HOLDER}}`, `{{YEAR}}` | license fields | GitHub user, current year |
 
 ## Layout
