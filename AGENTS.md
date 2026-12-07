@@ -20,5 +20,5 @@
 
 - `go vet ./...`, `go test ./...`, and `go build ./...` must pass before commit.
 - Update `design.md` when a decision changes; keep `README.md` user-focused.
-- This repository is a GitHub template: keep `{{TOKEN}}` placeholders intact in
-  the template itself. Only an instantiated copy should contain real names.
+- Placeholder tokens are resolved by `init.py` at instantiation time; keep
+  literal names out of source files in the template.
